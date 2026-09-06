@@ -1,0 +1,9 @@
+{
+  "appId": "com.salplan.app",
+  "appName": "SalPlan",
+  "webDir": "dist",
+  "bundledWebRuntime": false,
+  "server": {
+    "androidScheme": "https"
+  }
+}

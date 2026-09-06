@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">SalPlan</string>
+    <string name="title_activity_main">SalPlan</string>
+    <string name="package_name">com.salplan.app</string>
+    <string name="custom_url_scheme">com.salplan.app</string>
+</resources>
